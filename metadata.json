@@ -1,0 +1,5 @@
+{
+  "name": "Promotion Event Viewer",
+  "description": "A web application to browse ongoing and ended promotional events, inspired by a modern Korean UI design. Users can view a list of events and click to see the details of each promotion.",
+  "requestFramePermissions": []
+}
