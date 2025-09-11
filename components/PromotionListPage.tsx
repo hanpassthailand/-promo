@@ -33,8 +33,8 @@ const PromotionListPage: React.FC = () => {
     <div className="min-h-screen bg-gray-100">
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <div className="flex justify-center border-b border-gray-200">
-          <TabButton tab="ongoing">진행 중 이벤트</TabButton>
-          <TabButton tab="ended">종료된 이벤트</TabButton>
+          <TabButton tab="ongoing">โปรโมชั่นเดือนนี้</TabButton>
+          <TabButton tab="ended">ขั้นตอนการใช้งานต่างๆ</TabButton>
         </div>
 
         <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
